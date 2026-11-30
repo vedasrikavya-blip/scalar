@@ -38,7 +38,6 @@
   - [🧪 Testing](#-testing)
 - [📌 Project Roadmap](#-project-roadmap)
 - [🤝 Contributing](#-contributing)
-- [📄 License](#-license)
 - [👏 Acknowledgments](#-acknowledgments)
 
 ---
@@ -197,8 +196,6 @@ Run the development server locally:
 ❯ npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser to view the application.
-
 ### 🔧 API Layer (Deferred)
 
 The app currently talks to Supabase directly from the browser, with Row-Level Security as the
@@ -246,12 +243,6 @@ Run integration tests (RLS cross-user isolation) — requires a `TEST_DATABASE_U
 ---
 
 ## 🤝 Contributing
-
-Contributions are welcome! Here are several ways you can contribute:
-
-- **[Report Issues](https://github.com/kavya/budget_tracker/issues)**: Submit bugs found or log feature requests for the `simplebudget` project.
-- **[Submit Pull Requests](https://github.com/kavya/budget_tracker/pulls)**: Review open PRs, and submit your own PRs.
-
 <details closed>
 <summary>Contributing Guidelines</summary>
 
@@ -261,14 +252,7 @@ Contributions are welcome! Here are several ways you can contribute:
 4. **Make Changes**: Make your changes and commit them with descriptive commit messages.
 5. **Push to GitHub**: Push your changes to your forked repository.
 6. **Submit a Pull Request**: Submit a PR to the original repository.
-
 </details>
-
----
-
-## 📄 License
-
-This project is protected under the [MIT](https://choosealicense.com/licenses/mit/) License. Feel free to use, modify, and distribute.
 
 ---
 
